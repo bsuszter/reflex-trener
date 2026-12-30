@@ -1,0 +1,225 @@
+{
+  "id": "changes-06",
+  "title": "Változások – I'm getting tired",
+  "schemaVersion": 2,
+  "stages": [
+    {
+      "id": "state",
+      "type": "teach",
+      "title": "I am + melléknév – ilyen vagyok most",
+      "intro": "Az am/is/are + melléknév a pillanatnyi állapotot mondja el: I'm tired. Tagadás: I'm not tired. Kérdés: Are you tired? A get nem kell, ha nem a változásról beszélünk.",
+      "cardIds": [
+        "l06-state-tired",
+        "l06-state-no",
+        "l06-state-hungry-q",
+        "l06-state-dark",
+        "l06-state-cold"
+      ]
+    },
+    {
+      "id": "getting",
+      "type": "teach",
+      "title": "I am getting + melléknév – változom",
+      "requires": [
+        "state"
+      ],
+      "intro": "A get itt azt fejezi ki, hogy valamivé válok, valamilyen állapotba kerülök. I'm getting tired = kezdek fáradni. A getting után közvetlenül a melléknév áll; nem kell start vagy started. It is getting dark = sötétedik. Az it az időjárásra, környezetre utaló alany.",
+      "cardIds": [
+        "l06-getting-tired",
+        "l06-getting-hungry",
+        "l06-getting-dark",
+        "l06-getting-cold",
+        "l06-getting-wife",
+        "l06-getting-q"
+      ]
+    },
+    {
+      "id": "started",
+      "type": "teach",
+      "title": "It started ... – ténylegesen elkezdődött",
+      "requires": [
+        "getting"
+      ],
+      "intro": "Ha egy múltbeli esemény kezdetét mondjuk el, a start múlt ideje started. Most csak a már ismert eső és munka példáját gyakoroljuk. A getting tired mondatban nincs szükség a started szóra: ott egy folyamatban lévő állapotváltozást fejezünk ki.",
+      "cardIds": [
+        "l06-started-rain",
+        "l06-started-work"
+      ]
+    },
+    {
+      "id": "mixed",
+      "type": "practice",
+      "title": "Vegyes előhívás",
+      "requires": [
+        "started"
+      ],
+      "intro": "Most a megtanult mondatok keverednek. Először mondd ki vagy írd le önállóan; csak utána nézd meg a megoldást. A helyességet és az előhívást külön értékeld.",
+      "scope": "learned"
+    },
+    {
+      "id": "review",
+      "type": "review",
+      "title": "Késleltetett ismétlés",
+      "requires": [
+        "mixed"
+      ],
+      "intro": "Térj vissza később, különösen a segítséggel vagy hosszabb gondolkodás után felidézett mondatokhoz. Az azonnali, önálló előhívás több napon át a cél.",
+      "scope": "learned"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "l06-state",
+      "group": "be",
+      "title": "I am + melléknév – ilyen vagyok most",
+      "base": "I'm tired.",
+      "meaning": "Fáradt vagyok.",
+      "explanation": "Az am/is/are + melléknév a pillanatnyi állapotot mondja el: I'm tired. Tagadás: I'm not tired. Kérdés: Are you tired? A get nem kell, ha nem a változásról beszélünk.",
+      "examples": [
+        "I'm tired.",
+        "I'm not hungry.",
+        "Are you tired?"
+      ]
+    },
+    {
+      "id": "l06-getting",
+      "group": "be",
+      "title": "I am getting + melléknév – változom",
+      "base": "I'm getting tired.",
+      "meaning": "Kezdek fáradni.",
+      "explanation": "A get itt azt fejezi ki, hogy valamivé válok, valamilyen állapotba kerülök. I'm getting tired = kezdek fáradni. A getting után közvetlenül a melléknév áll; nem kell start vagy started. It is getting dark = sötétedik. Az it az időjárásra, környezetre utaló alany.",
+      "examples": [
+        "I'm getting tired.",
+        "It's getting dark.",
+        "I'm getting hungry."
+      ]
+    },
+    {
+      "id": "l06-started",
+      "group": "do",
+      "title": "It started ... – ténylegesen elkezdődött",
+      "base": "It started raining.",
+      "meaning": "Elkezdett esni az eső.",
+      "explanation": "Ha egy múltbeli esemény kezdetét mondjuk el, a start múlt ideje started. Most csak a már ismert eső és munka példáját gyakoroljuk. A getting tired mondatban nincs szükség a started szóra: ott egy folyamatban lévő állapotváltozást fejezünk ki.",
+      "examples": [
+        "It started raining.",
+        "I started working at eight."
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "l06-state-tired",
+      "pattern": "l06-state",
+      "form": "statement",
+      "hu": "Fáradt vagyok.",
+      "situation": "A jelenlegi állapotról beszéltek, nem annak változásáról. Mondd: Fáradt vagyok.",
+      "answer": "I'm tired."
+    },
+    {
+      "id": "l06-state-no",
+      "pattern": "l06-state",
+      "form": "negative",
+      "hu": "Nem vagyok fáradt.",
+      "situation": "A jelenlegi állapotról beszéltek, nem annak változásáról. Mondd: Nem vagyok fáradt.",
+      "answer": "I'm not tired."
+    },
+    {
+      "id": "l06-state-hungry-q",
+      "pattern": "l06-state",
+      "form": "question",
+      "hu": "Éhes vagy?",
+      "situation": "A jelenlegi állapotról beszéltek, nem annak változásáról. Mondd: Éhes vagy?",
+      "answer": "Are you hungry?"
+    },
+    {
+      "id": "l06-state-dark",
+      "pattern": "l06-state",
+      "form": "statement",
+      "hu": "Sötét van odakint.",
+      "situation": "A jelenlegi állapotról beszéltek, nem annak változásáról. Mondd: Sötét van odakint.",
+      "answer": "It's dark outside.",
+      "accepted": [
+        "It is dark outside."
+      ]
+    },
+    {
+      "id": "l06-state-cold",
+      "pattern": "l06-state",
+      "form": "statement",
+      "hu": "Hideg van odakint.",
+      "situation": "A jelenlegi állapotról beszéltek, nem annak változásáról. Mondd: Hideg van odakint.",
+      "answer": "It's cold outside."
+    },
+    {
+      "id": "l06-getting-tired",
+      "pattern": "l06-getting",
+      "form": "statement",
+      "hu": "Kezdek fáradni.",
+      "situation": "Észrevehető, hogy változik valakinek az állapota vagy az időjárás. Mondd: Kezdek fáradni.",
+      "answer": "I'm getting tired."
+    },
+    {
+      "id": "l06-getting-hungry",
+      "pattern": "l06-getting",
+      "form": "statement",
+      "hu": "Kezdek éhes lenni.",
+      "situation": "Észrevehető, hogy változik valakinek az állapota vagy az időjárás. Mondd: Kezdek éhes lenni.",
+      "answer": "I'm getting hungry."
+    },
+    {
+      "id": "l06-getting-dark",
+      "pattern": "l06-getting",
+      "form": "statement",
+      "hu": "Kezd sötétedni.",
+      "situation": "Észrevehető, hogy változik valakinek az állapota vagy az időjárás. Mondd: Kezd sötétedni.",
+      "answer": "It's getting dark."
+    },
+    {
+      "id": "l06-getting-cold",
+      "pattern": "l06-getting",
+      "form": "statement",
+      "hu": "Kezd hideg lenni odakint.",
+      "situation": "Észrevehető, hogy változik valakinek az állapota vagy az időjárás. Mondd: Kezd hideg lenni odakint.",
+      "answer": "It's getting cold outside."
+    },
+    {
+      "id": "l06-getting-wife",
+      "pattern": "l06-getting",
+      "form": "statement",
+      "hu": "A feleségem kezd fáradni.",
+      "situation": "Észrevehető, hogy változik valakinek az állapota vagy az időjárás. Mondd: A feleségem kezd fáradni.",
+      "answer": "My wife is getting tired."
+    },
+    {
+      "id": "l06-getting-q",
+      "pattern": "l06-getting",
+      "form": "question",
+      "hu": "Kezdesz fáradni?",
+      "situation": "Észrevehető, hogy változik valakinek az állapota vagy az időjárás. Mondd: Kezdesz fáradni?",
+      "answer": "Are you getting tired?"
+    },
+    {
+      "id": "l06-started-rain",
+      "pattern": "l06-started",
+      "form": "statement",
+      "hu": "Elkezdett esni az eső.",
+      "situation": "Egy tegnapi sétáról mesélsz; elmondod, mi történt az időjárással. Mondd: Elkezdett esni az eső.",
+      "answer": "It started raining.",
+      "accepted": [
+        "It started to rain."
+      ]
+    },
+    {
+      "id": "l06-started-work",
+      "pattern": "l06-started",
+      "form": "statement",
+      "hu": "Tegnap nyolckor kezdtem dolgozni.",
+      "situation": "Egy múltbeli esemény kezdetéről beszélsz. Mondd: Tegnap nyolckor kezdtem dolgozni.",
+      "answer": "I started working at eight yesterday.",
+      "accepted": [
+        "I started to work at eight yesterday."
+      ]
+    }
+  ]
+}
