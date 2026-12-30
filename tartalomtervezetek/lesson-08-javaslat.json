@@ -1,0 +1,270 @@
+{
+  "id": "hotel-08",
+  "title": "Utazás – a szállodában",
+  "schemaVersion": 2,
+  "stages": [
+    {
+      "id": "reservation",
+      "type": "teach",
+      "title": "I've booked a room – már lefoglaltam",
+      "intro": "A recepcióhoz érve a foglalás már megtörtént, és most fontos az eredménye. I've booked a room = foglaltam egy szobát. A have itt segédige; booked a book ige harmadik alakja (foglalni). I booked a room yesterday: tegnapi, lezárt esemény. Az időpontot ne keverd a két külön mintában.",
+      "cardIds": [
+        "l08-reservation-room",
+        "l08-reservation-tonight",
+        "l08-reservation-yesterday",
+        "l08-reservation-people",
+        "l08-reservation-not-yet"
+      ]
+    },
+    {
+      "id": "stay",
+      "type": "teach",
+      "title": "We're staying for two nights – két éjszakát maradunk",
+      "requires": [
+        "reservation"
+      ],
+      "intro": "A stay jelentése itt: megszállni, maradni. We're staying for two nights = két éjszakát maradunk. A for az időtartamot jelöli, ahogyan a for two hours (két órán át) szerkezetben is. Nem az érkezés időpontját, hanem a tartózkodás hosszát mondjuk.",
+      "cardIds": [
+        "l08-stay-two",
+        "l08-stay-family",
+        "l08-stay-three",
+        "l08-stay-q",
+        "l08-stay-one"
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "teach",
+      "title": "Hasznos kérdések a recepción",
+      "requires": [
+        "stay"
+      ],
+      "intro": "Ezeket teljes kifejezésként érdemes rögzíteni. When is breakfast? = Mikor van a reggeli? Is there Wi-Fi in our room? = Van wifi a szobánkban? What is the Wi-Fi password? = Mi a wifi-jelszó? A kérdésben az is kerül az alany elé, illetve a there elé. A Where is ...? helyre kérdez rá.",
+      "cardIds": [
+        "l08-questions-breakfast",
+        "l08-questions-wifi",
+        "l08-questions-password",
+        "l08-questions-card",
+        "l08-questions-myroom"
+      ]
+    },
+    {
+      "id": "mixed",
+      "type": "practice",
+      "title": "Vegyes előhívás",
+      "requires": [
+        "questions"
+      ],
+      "intro": "Most a megtanult mondatok keverednek. Először mondd ki vagy írd le önállóan; csak utána nézd meg a megoldást. A helyességet és az előhívást külön értékeld.",
+      "scope": "learned"
+    },
+    {
+      "id": "review",
+      "type": "review",
+      "title": "Késleltetett ismétlés",
+      "requires": [
+        "mixed"
+      ],
+      "intro": "Térj vissza később, különösen a segítséggel vagy hosszabb gondolkodás után felidézett mondatokhoz. Az azonnali, önálló előhívás több napon át a cél.",
+      "scope": "learned"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "l08-reservation",
+      "group": "do",
+      "title": "I've booked a room – már lefoglaltam",
+      "base": "I've booked a room.",
+      "meaning": "Foglaltam egy szobát.",
+      "explanation": "A recepcióhoz érve a foglalás már megtörtént, és most fontos az eredménye. I've booked a room = foglaltam egy szobát. A have itt segédige; booked a book ige harmadik alakja (foglalni). I booked a room yesterday: tegnapi, lezárt esemény. Az időpontot ne keverd a két külön mintában.",
+      "examples": [
+        "I've booked a room.",
+        "I've booked a room for tonight.",
+        "I booked a room yesterday."
+      ]
+    },
+    {
+      "id": "l08-stay",
+      "group": "be",
+      "title": "We're staying for two nights – két éjszakát maradunk",
+      "base": "We're staying for two nights.",
+      "meaning": "Két éjszakát maradunk.",
+      "explanation": "A stay jelentése itt: megszállni, maradni. We're staying for two nights = két éjszakát maradunk. A for az időtartamot jelöli, ahogyan a for two hours (két órán át) szerkezetben is. Nem az érkezés időpontját, hanem a tartózkodás hosszát mondjuk.",
+      "examples": [
+        "We're staying for two nights.",
+        "I'm staying with my family.",
+        "Are you staying for two nights?"
+      ]
+    },
+    {
+      "id": "l08-questions",
+      "group": "be",
+      "title": "Hasznos kérdések a recepción",
+      "base": "When is breakfast?",
+      "meaning": "Mikor van a reggeli?",
+      "explanation": "Ezeket teljes kifejezésként érdemes rögzíteni. When is breakfast? = Mikor van a reggeli? Is there Wi-Fi in our room? = Van wifi a szobánkban? What is the Wi-Fi password? = Mi a wifi-jelszó? A kérdésben az is kerül az alany elé, illetve a there elé. A Where is ...? helyre kérdez rá.",
+      "examples": [
+        "When is breakfast?",
+        "Is there Wi-Fi in our room?",
+        "What's the Wi-Fi password?"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "l08-reservation-room",
+      "pattern": "l08-reservation",
+      "form": "statement",
+      "hu": "Foglaltam egy szobát.",
+      "situation": "Épp megérkezel a szállodába; jelzed a már meglévő foglalást.",
+      "answer": "I've booked a room.",
+      "accepted": [
+        "I have reserved a room.",
+        "I've reserved a room.",
+        "I have a reservation."
+      ]
+    },
+    {
+      "id": "l08-reservation-tonight",
+      "pattern": "l08-reservation",
+      "form": "statement",
+      "hu": "Foglaltam egy szobát ma éjszakára.",
+      "situation": "Ma este jelentkezel be, a foglalásod erre az éjszakára szól.",
+      "answer": "I've booked a room for tonight.",
+      "accepted": [
+        "I've reserved a room for tonight."
+      ]
+    },
+    {
+      "id": "l08-reservation-yesterday",
+      "pattern": "l08-reservation",
+      "form": "statement",
+      "hu": "Tegnap foglaltam egy szobát.",
+      "situation": "A foglalás időpontját mondod el.",
+      "answer": "I booked a room yesterday.",
+      "accepted": [
+        "I reserved a room yesterday."
+      ]
+    },
+    {
+      "id": "l08-reservation-people",
+      "pattern": "l08-reservation",
+      "form": "statement",
+      "hu": "A foglalás három főre szól.",
+      "situation": "A szállodai foglalásról beszélsz. Mondd: A foglalás három főre szól.",
+      "answer": "The reservation is for three people.",
+      "accepted": [
+        "The booking is for three people."
+      ]
+    },
+    {
+      "id": "l08-reservation-not-yet",
+      "pattern": "l08-reservation",
+      "form": "negative",
+      "hu": "Még nem foglaltam szobát.",
+      "situation": "A szállodai foglalásról beszélsz. Mondd: Még nem foglaltam szobát.",
+      "answer": "I haven't booked a room yet.",
+      "accepted": [
+        "I haven't reserved a room yet."
+      ]
+    },
+    {
+      "id": "l08-stay-two",
+      "pattern": "l08-stay",
+      "form": "statement",
+      "hu": "Két éjszakát maradunk.",
+      "situation": "A recepciósnak a tartózkodás hosszáról vagy a veled utazókról beszélsz. Mondd: Két éjszakát maradunk.",
+      "answer": "We're staying for two nights.",
+      "accepted": [
+        "We are going to stay for two nights."
+      ]
+    },
+    {
+      "id": "l08-stay-family",
+      "pattern": "l08-stay",
+      "form": "statement",
+      "hu": "A családommal szállok meg itt.",
+      "situation": "A recepciósnak a tartózkodás hosszáról vagy a veled utazókról beszélsz. Mondd: A családommal szállok meg itt.",
+      "answer": "I'm staying here with my family."
+    },
+    {
+      "id": "l08-stay-three",
+      "pattern": "l08-stay",
+      "form": "statement",
+      "hu": "Három éjszakát maradunk.",
+      "situation": "A recepciósnak a tartózkodás hosszáról vagy a veled utazókról beszélsz. Mondd: Három éjszakát maradunk.",
+      "answer": "We're staying for three nights."
+    },
+    {
+      "id": "l08-stay-q",
+      "pattern": "l08-stay",
+      "form": "question",
+      "hu": "Két éjszakát maradtok?",
+      "situation": "A recepciósnak a tartózkodás hosszáról vagy a veled utazókról beszélsz. Mondd: Két éjszakát maradtok?",
+      "answer": "Are you staying for two nights?"
+    },
+    {
+      "id": "l08-stay-one",
+      "pattern": "l08-stay",
+      "form": "statement",
+      "hu": "Csak egy éjszakát maradok.",
+      "situation": "A recepciósnak a tartózkodás hosszáról vagy a veled utazókról beszélsz. Mondd: Csak egy éjszakát maradok.",
+      "answer": "I'm only staying for one night.",
+      "accepted": [
+        "I'm staying for just one night."
+      ]
+    },
+    {
+      "id": "l08-questions-breakfast",
+      "pattern": "l08-questions",
+      "form": "question",
+      "hu": "Mikor van a reggeli?",
+      "situation": "A szállodai tartózkodáshoz szükséges információkat tisztázzátok. Mondd: Mikor van a reggeli?",
+      "answer": "When is breakfast?",
+      "accepted": [
+        "What time is breakfast?"
+      ]
+    },
+    {
+      "id": "l08-questions-wifi",
+      "pattern": "l08-questions",
+      "form": "question",
+      "hu": "Van wifi a szobánkban?",
+      "situation": "A szállodai tartózkodáshoz szükséges információkat tisztázzátok. Mondd: Van wifi a szobánkban?",
+      "answer": "Is there Wi-Fi in our room?",
+      "accepted": [
+        "Is there wifi in our room?"
+      ]
+    },
+    {
+      "id": "l08-questions-password",
+      "pattern": "l08-questions",
+      "form": "question",
+      "hu": "Mi a wifi-jelszó?",
+      "situation": "A szállodai tartózkodáshoz szükséges információkat tisztázzátok. Mondd: Mi a wifi-jelszó?",
+      "answer": "What's the Wi-Fi password?",
+      "accepted": [
+        "What's the wifi password?"
+      ]
+    },
+    {
+      "id": "l08-questions-card",
+      "pattern": "l08-questions",
+      "form": "statement",
+      "hu": "A jelszó egy kis kártyán van a tévé mellett.",
+      "situation": "A szállodai tartózkodáshoz szükséges információkat tisztázzátok. Mondd: A jelszó egy kis kártyán van a tévé mellett.",
+      "answer": "The password is on a small card next to the TV.",
+      "accepted": [
+        "The password is on a little card next to the TV."
+      ]
+    },
+    {
+      "id": "l08-questions-myroom",
+      "pattern": "l08-questions",
+      "form": "question",
+      "hu": "Hol van a szobám?",
+      "situation": "A szállodai tartózkodáshoz szükséges információkat tisztázzátok. Mondd: Hol van a szobám?",
+      "answer": "Where is my room?"
+    }
+  ]
+}
