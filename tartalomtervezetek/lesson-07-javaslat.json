@@ -1,0 +1,246 @@
+{
+  "id": "skills-07",
+  "title": "Amiben jó vagyok – és amiben fejlődni szeretnék",
+  "schemaVersion": 2,
+  "stages": [
+    {
+      "id": "good-at",
+      "type": "teach",
+      "title": "I'm good at + -ing – jó vagyok valamiben",
+      "intro": "A good at egyben tanulandó kifejezés: jó vagyok valamiben. Tevékenység esetén az at után -ing alak áll: I'm good at cooking. Tagadás: I'm not good at ... Kérdés: Are you good at ...?",
+      "cardIds": [
+        "l07-good-at-cook",
+        "l07-good-at-computer",
+        "l07-good-at-english-no",
+        "l07-good-at-cook-q",
+        "l07-good-at-english-q"
+      ]
+    },
+    {
+      "id": "better-at",
+      "type": "teach",
+      "title": "I'm getting better at + -ing – egyre jobb vagyok",
+      "requires": [
+        "good-at"
+      ],
+      "intro": "Kapcsold össze a már tanult getting (változás) és at + -ing (tevékenység) részeket: I'm getting better at cooking. Ez azt jelenti, hogy fejlődöm. A better itt nem önmagában ige. I'm getting better at English esetén az English főnév, ezért nincs -ing.",
+      "cardIds": [
+        "l07-better-at-cook",
+        "l07-better-at-english",
+        "l07-better-at-speaking",
+        "l07-better-at-reading",
+        "l07-better-at-q"
+      ]
+    },
+    {
+      "id": "want-better",
+      "type": "teach",
+      "title": "I'd like to get better at + -ing – szeretnék fejlődni",
+      "requires": [
+        "better-at"
+      ],
+      "intro": "Három megtanult rész összekapcsolása: I'd like to (szeretnék) + get better at (jobbá válni valamiben) + tevékenység -ing alakban. Az I'd like to után ezért get, nem getting áll. Például: I'd like to get better at cooking.",
+      "cardIds": [
+        "l07-want-better-cook",
+        "l07-want-better-speak",
+        "l07-want-better-read",
+        "l07-want-better-computer",
+        "l07-want-better-q"
+      ]
+    },
+    {
+      "id": "mixed",
+      "type": "practice",
+      "title": "Vegyes előhívás",
+      "requires": [
+        "want-better"
+      ],
+      "intro": "Most a megtanult mondatok keverednek. Először mondd ki vagy írd le önállóan; csak utána nézd meg a megoldást. A helyességet és az előhívást külön értékeld.",
+      "scope": "learned"
+    },
+    {
+      "id": "review",
+      "type": "review",
+      "title": "Késleltetett ismétlés",
+      "requires": [
+        "mixed"
+      ],
+      "intro": "Térj vissza később, különösen a segítséggel vagy hosszabb gondolkodás után felidézett mondatokhoz. Az azonnali, önálló előhívás több napon át a cél.",
+      "scope": "learned"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "l07-good-at",
+      "group": "be",
+      "title": "I'm good at + -ing – jó vagyok valamiben",
+      "base": "I'm good at cooking.",
+      "meaning": "Jó vagyok a főzésben.",
+      "explanation": "A good at egyben tanulandó kifejezés: jó vagyok valamiben. Tevékenység esetén az at után -ing alak áll: I'm good at cooking. Tagadás: I'm not good at ... Kérdés: Are you good at ...?",
+      "examples": [
+        "I'm good at cooking.",
+        "I'm good at using a computer.",
+        "I'm not good at speaking English."
+      ]
+    },
+    {
+      "id": "l07-better-at",
+      "group": "be",
+      "title": "I'm getting better at + -ing – egyre jobb vagyok",
+      "base": "I'm getting better at cooking.",
+      "meaning": "Egyre jobb vagyok a főzésben.",
+      "explanation": "Kapcsold össze a már tanult getting (változás) és at + -ing (tevékenység) részeket: I'm getting better at cooking. Ez azt jelenti, hogy fejlődöm. A better itt nem önmagában ige. I'm getting better at English esetén az English főnév, ezért nincs -ing.",
+      "examples": [
+        "I'm getting better at cooking.",
+        "I'm getting better at speaking English.",
+        "I'm getting better at English."
+      ]
+    },
+    {
+      "id": "l07-want-better",
+      "group": "do",
+      "title": "I'd like to get better at + -ing – szeretnék fejlődni",
+      "base": "I'd like to get better at cooking.",
+      "meaning": "Szeretnék jobb lenni a főzésben.",
+      "explanation": "Három megtanult rész összekapcsolása: I'd like to (szeretnék) + get better at (jobbá válni valamiben) + tevékenység -ing alakban. Az I'd like to után ezért get, nem getting áll. Például: I'd like to get better at cooking.",
+      "examples": [
+        "I'd like to get better at cooking.",
+        "I'd like to get better at speaking English."
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "l07-good-at-cook",
+      "pattern": "l07-good-at",
+      "form": "statement",
+      "hu": "Jó vagyok a főzésben.",
+      "situation": "Arról beszélgettek, milyen tevékenység megy jól. Mondd: Jó vagyok a főzésben.",
+      "answer": "I'm good at cooking."
+    },
+    {
+      "id": "l07-good-at-computer",
+      "pattern": "l07-good-at",
+      "form": "statement",
+      "hu": "Jó vagyok a számítógép használatában.",
+      "situation": "Arról beszélgettek, milyen tevékenység megy jól. Mondd: Jó vagyok a számítógép használatában.",
+      "answer": "I'm good at using a computer.",
+      "accepted": [
+        "I'm good at using computers."
+      ]
+    },
+    {
+      "id": "l07-good-at-english-no",
+      "pattern": "l07-good-at",
+      "form": "negative",
+      "hu": "Nem vagyok jó az angol beszédben.",
+      "situation": "Arról beszélgettek, milyen tevékenység megy jól. Mondd: Nem vagyok jó az angol beszédben.",
+      "answer": "I'm not good at speaking English."
+    },
+    {
+      "id": "l07-good-at-cook-q",
+      "pattern": "l07-good-at",
+      "form": "question",
+      "hu": "Jó vagy a főzésben?",
+      "situation": "Arról beszélgettek, milyen tevékenység megy jól. Mondd: Jó vagy a főzésben?",
+      "answer": "Are you good at cooking?"
+    },
+    {
+      "id": "l07-good-at-english-q",
+      "pattern": "l07-good-at",
+      "form": "question",
+      "hu": "Jó vagy az angol beszédben?",
+      "situation": "Arról beszélgettek, milyen tevékenység megy jól. Mondd: Jó vagy az angol beszédben?",
+      "answer": "Are you good at speaking English?"
+    },
+    {
+      "id": "l07-better-at-cook",
+      "pattern": "l07-better-at",
+      "form": "statement",
+      "hu": "Egyre jobb vagyok a főzésben.",
+      "situation": "Az eddig tapasztalt fejlődésről beszélgettek. Mondd: Egyre jobb vagyok a főzésben.",
+      "answer": "I'm getting better at cooking."
+    },
+    {
+      "id": "l07-better-at-english",
+      "pattern": "l07-better-at",
+      "form": "statement",
+      "hu": "Egyre jobb vagyok angolból.",
+      "situation": "Az eddig tapasztalt fejlődésről beszélgettek. Mondd: Egyre jobb vagyok angolból.",
+      "answer": "I'm getting better at English."
+    },
+    {
+      "id": "l07-better-at-speaking",
+      "pattern": "l07-better-at",
+      "form": "statement",
+      "hu": "Egyre jobb vagyok az angol beszédben.",
+      "situation": "Az eddig tapasztalt fejlődésről beszélgettek. Mondd: Egyre jobb vagyok az angol beszédben.",
+      "answer": "I'm getting better at speaking English."
+    },
+    {
+      "id": "l07-better-at-reading",
+      "pattern": "l07-better-at",
+      "form": "statement",
+      "hu": "Egyre jobb vagyok az angol szövegek olvasásában.",
+      "situation": "Az eddig tapasztalt fejlődésről beszélgettek. Mondd: Egyre jobb vagyok az angol szövegek olvasásában.",
+      "answer": "I'm getting better at reading English texts."
+    },
+    {
+      "id": "l07-better-at-q",
+      "pattern": "l07-better-at",
+      "form": "question",
+      "hu": "Egyre jobb vagy az angol beszédben?",
+      "situation": "Az eddig tapasztalt fejlődésről beszélgettek. Mondd: Egyre jobb vagy az angol beszédben?",
+      "answer": "Are you getting better at speaking English?"
+    },
+    {
+      "id": "l07-want-better-cook",
+      "pattern": "l07-want-better",
+      "form": "statement",
+      "hu": "Szeretnék jobb lenni a főzésben.",
+      "situation": "Arról beszélgettek, melyik készséget szeretnétek fejleszteni. Mondd: Szeretnék jobb lenni a főzésben.",
+      "answer": "I'd like to get better at cooking.",
+      "accepted": [
+        "I'd like to improve my cooking skills."
+      ]
+    },
+    {
+      "id": "l07-want-better-speak",
+      "pattern": "l07-want-better",
+      "form": "statement",
+      "hu": "Szeretnék jobb lenni az angol beszédben.",
+      "situation": "Arról beszélgettek, melyik készséget szeretnétek fejleszteni. Mondd: Szeretnék jobb lenni az angol beszédben.",
+      "answer": "I'd like to get better at speaking English.",
+      "accepted": [
+        "I'd like to improve my spoken English."
+      ]
+    },
+    {
+      "id": "l07-want-better-read",
+      "pattern": "l07-want-better",
+      "form": "statement",
+      "hu": "Szeretnék jobb lenni az angol szövegek olvasásában.",
+      "situation": "Arról beszélgettek, melyik készséget szeretnétek fejleszteni. Mondd: Szeretnék jobb lenni az angol szövegek olvasásában.",
+      "answer": "I'd like to get better at reading English texts."
+    },
+    {
+      "id": "l07-want-better-computer",
+      "pattern": "l07-want-better",
+      "form": "statement",
+      "hu": "Szeretnék jobb lenni a számítógép használatában.",
+      "situation": "Arról beszélgettek, melyik készséget szeretnétek fejleszteni. Mondd: Szeretnék jobb lenni a számítógép használatában.",
+      "answer": "I'd like to get better at using a computer.",
+      "accepted": [
+        "I'd like to get better at using computers."
+      ]
+    },
+    {
+      "id": "l07-want-better-q",
+      "pattern": "l07-want-better",
+      "form": "question",
+      "hu": "Szeretnél jobb lenni a főzésben?",
+      "situation": "Arról beszélgettek, melyik készséget szeretnétek fejleszteni. Mondd: Szeretnél jobb lenni a főzésben?",
+      "answer": "Would you like to get better at cooking?"
+    }
+  ]
+}
