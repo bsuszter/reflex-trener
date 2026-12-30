@@ -1,0 +1,296 @@
+{
+  "id": "preferences-05",
+  "title": "Szeretek, szeretnék, kedvem van",
+  "schemaVersion": 2,
+  "stages": [
+    {
+      "id": "like",
+      "type": "teach",
+      "title": "I like + -ing – általában szeretek valamit",
+      "intro": "A like után ebben a leckében -ing alakot használunk, ha azt mondjuk, milyen tevékenységet szeretünk általában: I like reading. Tagadás: I don't like reading. Kérdés: Do you like reading? Nem ugyanaz, mint egy mostani kívánság.",
+      "cardIds": [
+        "l05-like-read",
+        "l05-like-music",
+        "l05-like-cook-no",
+        "l05-like-walk-q",
+        "l05-like-rock"
+      ]
+    },
+    {
+      "id": "would-like",
+      "type": "teach",
+      "title": "I'd like to + alapalak – szeretnék",
+      "requires": [
+        "like"
+      ],
+      "intro": "Az I'd like to egyetlen megtanulandó kezdőpanel: szeretnék valamit csinálni. Utána az ige alapalakja következik: I'd like to read. Nem I'd like reading. Kérdés: Would you like to ...? Tagadás: I wouldn't like to ... (nem szeretnék…).",
+      "cardIds": [
+        "l05-would-like-read",
+        "l05-would-like-walk",
+        "l05-would-like-family",
+        "l05-would-like-practice",
+        "l05-would-like-go-no",
+        "l05-would-like-read-q"
+      ]
+    },
+    {
+      "id": "feel-like",
+      "type": "teach",
+      "title": "I feel like + -ing – kedvem van hozzá",
+      "requires": [
+        "would-like"
+      ],
+      "intro": "A feel like jelentése itt: éppen kedvem van valamihez. Utána -ing alak: I feel like reading. Tagadás: I don't feel like reading. Kérdés: Do you feel like reading? A like (általában szeretem), I'd like to (szeretnék) és feel like (most kedvem van) külön panelek.",
+      "cardIds": [
+        "l05-feel-like-read",
+        "l05-feel-like-coffee",
+        "l05-feel-like-work-no",
+        "l05-feel-like-cook",
+        "l05-feel-like-walk-q",
+        "l05-feel-like-home-no"
+      ]
+    },
+    {
+      "id": "mixed",
+      "type": "practice",
+      "title": "Vegyes előhívás",
+      "requires": [
+        "feel-like"
+      ],
+      "intro": "Most a megtanult mondatok keverednek. Először mondd ki vagy írd le önállóan; csak utána nézd meg a megoldást. A helyességet és az előhívást külön értékeld.",
+      "scope": "learned"
+    },
+    {
+      "id": "review",
+      "type": "review",
+      "title": "Késleltetett ismétlés",
+      "requires": [
+        "mixed"
+      ],
+      "intro": "Térj vissza később, különösen a segítséggel vagy hosszabb gondolkodás után felidézett mondatokhoz. Az azonnali, önálló előhívás több napon át a cél.",
+      "scope": "learned"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "l05-like",
+      "group": "do",
+      "title": "I like + -ing – általában szeretek valamit",
+      "base": "I like reading.",
+      "meaning": "Szeretek olvasni.",
+      "explanation": "A like után ebben a leckében -ing alakot használunk, ha azt mondjuk, milyen tevékenységet szeretünk általában: I like reading. Tagadás: I don't like reading. Kérdés: Do you like reading? Nem ugyanaz, mint egy mostani kívánság.",
+      "examples": [
+        "I like reading.",
+        "I don't like cooking.",
+        "Do you like reading?"
+      ]
+    },
+    {
+      "id": "l05-would-like",
+      "group": "do",
+      "title": "I'd like to + alapalak – szeretnék",
+      "base": "I'd like to read a bit.",
+      "meaning": "Szeretnék egy kicsit olvasni.",
+      "explanation": "Az I'd like to egyetlen megtanulandó kezdőpanel: szeretnék valamit csinálni. Utána az ige alapalakja következik: I'd like to read. Nem I'd like reading. Kérdés: Would you like to ...? Tagadás: I wouldn't like to ... (nem szeretnék…).",
+      "examples": [
+        "I'd like to read.",
+        "I'd like to spend time with my family.",
+        "Would you like to go for a walk?"
+      ]
+    },
+    {
+      "id": "l05-feel-like",
+      "group": "do",
+      "title": "I feel like + -ing – kedvem van hozzá",
+      "base": "I feel like reading a bit.",
+      "meaning": "Kedvem van egy kicsit olvasni.",
+      "explanation": "A feel like jelentése itt: éppen kedvem van valamihez. Utána -ing alak: I feel like reading. Tagadás: I don't feel like reading. Kérdés: Do you feel like reading? A like (általában szeretem), I'd like to (szeretnék) és feel like (most kedvem van) külön panelek.",
+      "examples": [
+        "I feel like reading.",
+        "I don't feel like working today.",
+        "Do you feel like cooking?"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "l05-like-read",
+      "pattern": "l05-like",
+      "form": "statement",
+      "hu": "Szeretek olvasni.",
+      "situation": "Az általános szokásaidról és kedvelt tevékenységeidről beszélgettek. Mondd: Szeretek olvasni.",
+      "answer": "I like reading.",
+      "accepted": [
+        "I like to read."
+      ]
+    },
+    {
+      "id": "l05-like-music",
+      "pattern": "l05-like",
+      "form": "statement",
+      "hu": "Szeretek zenét hallgatni.",
+      "situation": "Az általános szokásaidról és kedvelt tevékenységeidről beszélgettek. Mondd: Szeretek zenét hallgatni.",
+      "answer": "I like listening to music.",
+      "accepted": [
+        "I like to listen to music."
+      ]
+    },
+    {
+      "id": "l05-like-cook-no",
+      "pattern": "l05-like",
+      "form": "negative",
+      "hu": "Nem szeretek főzni.",
+      "situation": "Az általános szokásaidról és kedvelt tevékenységeidről beszélgettek. Mondd: Nem szeretek főzni.",
+      "answer": "I don't like cooking.",
+      "accepted": [
+        "I don't like to cook."
+      ]
+    },
+    {
+      "id": "l05-like-walk-q",
+      "pattern": "l05-like",
+      "form": "question",
+      "hu": "Szeretsz sétálni?",
+      "situation": "Az általános szokásaidról és kedvelt tevékenységeidről beszélgettek. Mondd: Szeretsz sétálni?",
+      "answer": "Do you like walking?",
+      "accepted": [
+        "Do you like to walk?"
+      ]
+    },
+    {
+      "id": "l05-like-rock",
+      "pattern": "l05-like",
+      "form": "statement",
+      "hu": "Szeretek rockzenét hallgatni.",
+      "situation": "Az általános szokásaidról és kedvelt tevékenységeidről beszélgettek. Mondd: Szeretek rockzenét hallgatni.",
+      "answer": "I like listening to rock music.",
+      "accepted": [
+        "I like to listen to rock music."
+      ]
+    },
+    {
+      "id": "l05-would-like-read",
+      "pattern": "l05-would-like",
+      "form": "statement",
+      "hu": "Szeretnék egy kicsit olvasni.",
+      "situation": "A kívánságokról és arról beszélgettek, mit szeretnétek csinálni. Mondd: Szeretnék egy kicsit olvasni.",
+      "answer": "I'd like to read a bit.",
+      "accepted": [
+        "I'd like to read a little."
+      ]
+    },
+    {
+      "id": "l05-would-like-walk",
+      "pattern": "l05-would-like",
+      "form": "statement",
+      "hu": "Szeretnék egy kicsit sétálni.",
+      "situation": "A kívánságokról és arról beszélgettek, mit szeretnétek csinálni. Mondd: Szeretnék egy kicsit sétálni.",
+      "answer": "I'd like to walk a bit.",
+      "accepted": [
+        "I'd like to walk a little.",
+        "I'd like to go for a short walk."
+      ]
+    },
+    {
+      "id": "l05-would-like-family",
+      "pattern": "l05-would-like",
+      "form": "statement",
+      "hu": "Szeretnék több időt tölteni a családommal.",
+      "situation": "A kívánságokról és arról beszélgettek, mit szeretnétek csinálni. Mondd: Szeretnék több időt tölteni a családommal.",
+      "answer": "I'd like to spend more time with my family."
+    },
+    {
+      "id": "l05-would-like-practice",
+      "pattern": "l05-would-like",
+      "form": "statement",
+      "hu": "Ma is szeretnék gyakorolni.",
+      "situation": "A kívánságokról és arról beszélgettek, mit szeretnétek csinálni. Mondd: Ma is szeretnék gyakorolni.",
+      "answer": "I'd like to practise today too.",
+      "accepted": [
+        "I'd like to practice today too.",
+        "I'd like to practise today as well.",
+        "I'd like to practice today as well."
+      ]
+    },
+    {
+      "id": "l05-would-like-go-no",
+      "pattern": "l05-would-like",
+      "form": "negative",
+      "hu": "Nem szeretnék egyedül menni.",
+      "situation": "A kívánságokról és arról beszélgettek, mit szeretnétek csinálni. Mondd: Nem szeretnék egyedül menni.",
+      "answer": "I wouldn't like to go alone.",
+      "accepted": [
+        "I would not like to go alone."
+      ]
+    },
+    {
+      "id": "l05-would-like-read-q",
+      "pattern": "l05-would-like",
+      "form": "question",
+      "hu": "Szeretnél egy kicsit olvasni?",
+      "situation": "A kívánságokról és arról beszélgettek, mit szeretnétek csinálni. Mondd: Szeretnél egy kicsit olvasni?",
+      "answer": "Would you like to read a bit?",
+      "accepted": [
+        "Would you like to read a little?"
+      ]
+    },
+    {
+      "id": "l05-feel-like-read",
+      "pattern": "l05-feel-like",
+      "form": "statement",
+      "hu": "Kedvem van egy kicsit olvasni.",
+      "situation": "Arról beszélgettek, hogy éppen mihez van kedvetek. Mondd: Kedvem van egy kicsit olvasni.",
+      "answer": "I feel like reading a bit.",
+      "accepted": [
+        "I feel like reading a little."
+      ]
+    },
+    {
+      "id": "l05-feel-like-coffee",
+      "pattern": "l05-feel-like",
+      "form": "statement",
+      "hu": "Kedvem van inni egy csésze kávét.",
+      "situation": "Arról beszélgettek, hogy éppen mihez van kedvetek. Mondd: Kedvem van inni egy csésze kávét.",
+      "answer": "I feel like drinking a cup of coffee.",
+      "accepted": [
+        "I feel like having a cup of coffee."
+      ]
+    },
+    {
+      "id": "l05-feel-like-work-no",
+      "pattern": "l05-feel-like",
+      "form": "negative",
+      "hu": "Ma nincs kedvem dolgozni.",
+      "situation": "Arról beszélgettek, hogy éppen mihez van kedvetek. Mondd: Ma nincs kedvem dolgozni.",
+      "answer": "I don't feel like working today."
+    },
+    {
+      "id": "l05-feel-like-cook",
+      "pattern": "l05-feel-like",
+      "form": "statement",
+      "hu": "Kedvem van főzni.",
+      "situation": "Arról beszélgettek, hogy éppen mihez van kedvetek. Mondd: Kedvem van főzni.",
+      "answer": "I feel like cooking."
+    },
+    {
+      "id": "l05-feel-like-walk-q",
+      "pattern": "l05-feel-like",
+      "form": "question",
+      "hu": "Van kedved egy kicsit sétálni?",
+      "situation": "Arról beszélgettek, hogy éppen mihez van kedvetek. Mondd: Van kedved egy kicsit sétálni?",
+      "answer": "Do you feel like walking a bit?",
+      "accepted": [
+        "Do you feel like walking a little?",
+        "Do you feel like going for a short walk?"
+      ]
+    },
+    {
+      "id": "l05-feel-like-home-no",
+      "pattern": "l05-feel-like",
+      "form": "negative",
+      "hu": "Ma nincs kedvem kimozdulni.",
+      "situation": "Arról beszélgettek, hogy éppen mihez van kedvetek. Mondd: Ma nincs kedvem kimozdulni.",
+      "answer": "I don't feel like going out today."
+    }
+  ]
+}
