@@ -20,6 +20,26 @@
       "id": "past-choice-04",
       "title": "Múlt idő tudatosan – Past Simple és Present Perfect",
       "file": "lesson-04.json"
+    },
+    {
+      "id": "preferences-05",
+      "title": "Szeretek, szeretnék, kedvem van",
+      "file": "lesson-05.json"
+    },
+    {
+      "id": "changes-06",
+      "title": "Változások – I'm getting tired",
+      "file": "lesson-06.json"
+    },
+    {
+      "id": "skills-07",
+      "title": "Amiben jó vagyok – és amiben fejlődni szeretnék",
+      "file": "lesson-07.json"
+    },
+    {
+      "id": "hotel-08",
+      "title": "Utazás – a szállodában",
+      "file": "lesson-08.json"
     }
   ]
 }
